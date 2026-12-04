@@ -241,21 +241,21 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
+            <h1 class="title is-1 publication-title">Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation</h1>
             <div class="is-size-5 publication-authors">
               <!-- TODO: Replace with your paper authors and their personal links -->
               <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
+                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">Henry O. Velesaca</a><sup>*</sup>,</span>
                 <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
+                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Luigi Miranda</a><sup>*</sup>,</span>
                   <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
+                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Angel Sappa</a>
                   </span>
                   </div>
 
                   <div class="is-size-5 publication-authors">
                     <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
+                    <span class="author-block">CIDIS - ESPOL<br>VISAPP 2027</span>
                     <!-- TODO: Remove this line if no equal contribution -->
                     <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
                   </div>
@@ -341,7 +341,8 @@
         <div class="content has-text-justified">
           <!-- TODO: Replace with your paper abstract -->
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
+            Camouflaged Object Detection (COD) aims to segment objects that blend into their surroundings. Bird-focused benchmarks complement general-purpose COD datasets by enabling a closer examination of segmentation errors in structures such as tails, legs, and beaks.
+We introduce Camo-Birds, a benchmark for camouflaged bird detection derived from the Caltech-UCSD Birds-200-2011 (CUB-200-2011) dataset. Images are selected automatically using the perceptually validated camouflage score proposed by Lamdouar et al. This score combines reconstruction fidelity, which assesses how well the bird can be reconstructed from its surrounding background, with boundary visibility, which assesses how detectable its contour is. Applying a combined-score threshold of 0.75 yields 1,062 images with pixel-level masks. We evaluate fourteen segmentation methods using seven standard metrics to characterise their performance on this bird-focused benchmark. Camo-Birds will be publicly available on GitHub.
           </p>
         </div>
       </div>
